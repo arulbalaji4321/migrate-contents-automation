@@ -1,0 +1,12 @@
+#!/bin/bash
+
+LOG_PATH="/var/log/sync-to-pro.log"
+
+if [ -f "$LOG_PATH" ]; then
+    echo "📄 Showing contents of $LOG_PATH:"
+    cat "$LOG_PATH"
+else
+    echo "⚠️ Log file not found: $LOG_PATH"
+    exit 1
+fi
+
